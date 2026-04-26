@@ -133,8 +133,8 @@ export const runAnalysis = (financials) => {
   const roce = roceBase > 0 ? (latestEbitda / roceBase) * 100 : null
   const revenueCagr = getCagr(oldestRevenue, latestRevenue)
   const profitCagr = oldestProfit <= 0 || latestProfit <= 0 ? null : getCagr(oldestProfit, latestProfit)
-  const eps = latestShares > 0 ? latestProfit / latestShares : null
-  const pe = eps !== null && eps > 0 ? latestPrice / eps : null
+  const fifthYearEps = latestShares > 0 ? latestProfit / latestShares : null
+  const pe = fifthYearEps !== null && fifthYearEps > 0 ? latestPrice / fifthYearEps : null
   const enterpriseValue = latestShares * latestPrice + latestDebt - latestCash
   const evEbitda = latestEbitda > 0 ? enterpriseValue / latestEbitda : null
   const debtToEquity = latestEquity > 0 ? latestDebt / latestEquity : null

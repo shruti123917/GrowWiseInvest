@@ -22,35 +22,15 @@ function Navbar() {
             <NavLink to="/analysis" className={linkClasses}>
               Market Analysis
             </NavLink>
-            <span className="border-b-2 border-transparent px-1 py-5 text-sm text-slate-400">Portfolio</span>
-            <span className="border-b-2 border-transparent px-1 py-5 text-sm text-slate-400">Watchlist</span>
-            <span className="border-b-2 border-transparent px-1 py-5 text-sm text-slate-400">Reports</span>
           </nav>
         </div>
 
-        <div className="flex items-center gap-4">
-          <Link
-            to="/analysis"
-            className="rounded-2xl bg-emerald-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
-          >
-            Analyze Stock
-          </Link>
-
-          <div className="hidden items-center gap-2 md:flex">
-            <button
-              type="button"
-              className="flex h-10 w-10 items-center justify-center rounded-2xl text-slate-400 transition hover:bg-white/5 hover:text-white"
-            >
-              🔔
-            </button>
-            <button
-              type="button"
-              className="flex h-10 w-10 items-center justify-center rounded-2xl text-slate-400 transition hover:bg-white/5 hover:text-white"
-            >
-              ◉
-            </button>
-          </div>
-        </div>
+        <Link
+          to="/analysis"
+          className="rounded-2xl bg-emerald-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
+        >
+          Analyze Stock
+        </Link>
       </div>
     </header>
   )

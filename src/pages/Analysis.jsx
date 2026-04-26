@@ -10,8 +10,8 @@ import { initialFinancials, runAnalysis, validateFinancials } from '../utils/ana
 function EmptyState() {
   return (
     <div className="glass-panel flex min-h-[420px] flex-col items-center justify-center p-8 text-center">
-      <div className="flex h-16 w-16 items-center justify-center rounded-3xl border border-emerald-400/20 bg-emerald-400/10 text-2xl text-emerald-300">
-        ⌁
+      <div className="flex h-16 w-16 items-center justify-center rounded-3xl border border-emerald-400/20 bg-emerald-400/10 text-2xl font-semibold text-emerald-300">
+        GI
       </div>
       <h2 className="mt-6 text-2xl font-semibold tracking-tight text-white">Waiting for analysis</h2>
       <p className="mt-3 max-w-md text-sm leading-7 text-slate-400">
@@ -55,14 +55,14 @@ function Analysis() {
   return (
     <div className="space-y-8">
       <header>
-        <h1 className="text-5xl font-semibold tracking-tight text-white">Fundamental Terminal</h1>
+        <h1 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl">Fundamental Terminal</h1>
         <p className="mt-4 text-lg text-slate-400">
           Input historical data to generate an institutional-grade investment thesis.
         </p>
       </header>
 
       <div className="grid gap-8 xl:grid-cols-[1.05fr_0.95fr]">
-        <div id="analysis-financials" className="xl:sticky xl:top-24 xl:self-start">
+        <div id="analysis-financials" className="xl:sticky xl:top-28 xl:self-start">
           <InputForm
             financials={financials}
             onSeriesChange={handleSeriesChange}

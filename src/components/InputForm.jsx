@@ -82,7 +82,7 @@ function InputForm({ financials, onSeriesChange, onAnalyze, isLoading, error }) 
               isLoading ? 'animate-spin border-2 border-slate-950/20 border-t-slate-950' : 'group-hover:translate-x-1',
             ].join(' ')}
           >
-            {!isLoading ? '→' : ''}
+            {!isLoading ? '>' : ''}
           </span>
         </button>
       </div>
